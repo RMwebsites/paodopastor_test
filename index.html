@@ -3,13 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pão do Pastor — Padaria na Lapa · Pão da semana, encomendas e workshops</title>
+<title>Pão do Pastor | Padaria artesanal na Lapa, Lisboa</title>
 <meta name="description" content="Padaria artesanal do padeiro Eduardo Pastor, na Lapa, em Lisboa. Pão da semana, encomendas e workshops de pão.">
 <meta property="og:title" content="Pão do Pastor — Um lugar para ficar mais um pouco">
 <meta property="og:description" content="Padaria artesanal na Lapa. Pão da semana, encomendas e workshops.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1767065888005-cdbfcb4619c3?auto=format&fit=crop&w=1200&h=630&q=80">
-<meta name="theme-color" content="#F8F3EA">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2326221F'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='28' text-anchor='middle' fill='%23F8F3EA'%3EP%3C/text%3E%3C/svg%3E">
+<!-- SEO (googleopt) -->
+<link rel="canonical" href="https://rmwebsites.github.io/paodopastor_test/">
+<!-- Protótipo ainda não aprovado pelo cliente: retirar a linha seguinte no lançamento (domínio próprio). -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Pão do Pastor">
+<meta property="og:url" content="https://rmwebsites.github.io/paodopastor_test/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Bakery",
+ "name": "Pão do Pastor",
+ "telephone": "+351968022637",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Rua de São Félix, 33B",
+  "addressLocality": "Lisboa",
+  "addressCountry": "PT",
+  "postalCode": "1200-838"
+ },
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "08:00",
+   "closes": "18:00"
+  },
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Saturday"
+   ],
+   "opens": "08:00",
+   "closes": "13:00"
+  }
+ ],
+ "sameAs": [
+  "https://www.instagram.com/paodopastor/"
+ ],
+ "description": "Padaria artesanal do padeiro Eduardo Pastor, na Lapa, em Lisboa. Pão da semana, encomendas e workshops de pão.",
+ "url": "https://rmwebsites.github.io/paodopastor_test/",
+ "image": "https://images.unsplash.com/photo-1767065888005-cdbfcb4619c3?auto=format&fit=crop&w=1200&h=630&q=80"
+}
+</script>
+<!-- /SEO -->
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23C26C55'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='28' text-anchor='middle' fill='%23F8F3EA'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]motion\b/.test(location.search)){document.documentElement.classList.add('m');setTimeout(()=>document.documentElement.classList.remove('m'),3000)}</script>
@@ -107,12 +158,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:640px){.nav .status{display:none}.brand small{display:none}.tl{grid-template-columns:1fr}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;background:var(--char);border-radius:8px}.callbar a{flex:1;height:46px;border-radius:4px;display:grid;place-items:center;font-weight:600;color:var(--flour)}.callbar .c1{background:var(--crust)}footer{padding-bottom:96px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
 
-/* ===== v3: all-charcoal bakery, crust orange, IM Fell English + Inter Tight ===== */
-:root{--char:#121110;--char-2:#1E1C1A;--crust:#E0702A;--crust-text:#F08A45;--flour:#121110;--flour-2:#1A1816;--ink:#F4EFE8;--body:#CFC7BC;--muted:#9A9186;--hairline:#2C2926}
+/* ===== v3: all-charcoal bakery, logo terracotta + olive + sage (from Instagram), IM Fell English + Inter Tight ===== */
+:root{--char:#121110;--char-2:#1E1C1A;--crust:#C9745D;--crust-text:#DB957C;--flour:#121110;--flour-2:#313B22;--ink:#F4EFE8;--body:#CFC7BC;--muted:#A3B28F;--hairline:#2C2926}
 body{background:var(--char);color:var(--ink)}
 .nav{background:rgba(18,17,16,.94)}.nav.scrolled{border-bottom-color:var(--hairline)}.brand{font-family:"IM Fell English SC",serif;font-size:28px}
 .hero h1{font-size:clamp(56px,7.4vw,124px);line-height:.95}.hero h1 em{color:var(--crust);font-size:1em}
-.btn-dark{background:var(--crust);color:#120A03}.btn-dark:hover{background:#F08A45}.btn-line{border-color:#5A544D;color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--char)}
+.btn-dark{background:var(--crust);color:#120A03}.btn-dark:hover{background:#DB957C}.btn-line{border-color:#5A544D;color:var(--ink)}.btn-line:hover{background:var(--ink);color:var(--char)}
 .loaf{border-radius:2px}
 .board{background:var(--crust);color:#120A03}.board .top{border-bottom-color:rgba(18,10,3,.25)}.board h2{font-family:"IM Fell English SC",serif}.board .wk,.board li span{color:#3A1A06}.board li::after{border-bottom-color:rgba(18,10,3,.35)}.board .foot{color:#3A1A06;border-top-color:rgba(18,10,3,.25)}.board::before{display:none}
 .time{background:var(--flour-2)}.tl .bar{background:var(--hairline)}.stage .pin{background:var(--flour-2)}.stage.on .pin{background:var(--crust)}.stage .ph{background:var(--hairline)}
@@ -123,6 +174,10 @@ body{background:var(--char);color:var(--ink)}
 footer{border-top-color:var(--hairline)}
 .callbar{background:#000}.callbar .c1{color:#120A03}
 .eyebrow{color:var(--crust-text)}
+
+/* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
+.nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.nav{will-change:transform}
 </style>
 </head>
 <body>
@@ -143,7 +198,7 @@ footer{border-top-color:var(--hairline)}
       </h1>
       <p data-intro>Padaria artesanal do padeiro Eduardo Pastor, na Lapa. Pão da semana, encomendas e workshops de pão.</p>
       <div class="actions" data-intro><a class="btn btn-dark" href="tel:+351968022637">Encomendar por telefone</a><a class="btn btn-line" href="#workshops">Workshops</a></div>
-      <div class="loaf" data-unveil><img src="https://images.unsplash.com/photo-1767065888005-cdbfcb4619c3?auto=format&fit=crop&w=1400&q=80" alt="Côdea estaladiça de um pão de fermentação lenta" fetchpriority="high" data-parallax="8"></div>
+      <div class="loaf" data-unveil><img width="1400" height="2098" src="https://images.unsplash.com/photo-1767065888005-cdbfcb4619c3?auto=format&fit=crop&w=1400&q=80" alt="Côdea estaladiça de um pão de fermentação lenta" fetchpriority="high" data-parallax="8"></div>
     </div>
     <aside class="board" id="semana" data-intro aria-label="Pão da semana">
       <div class="top"><h2>Pão da semana</h2><span class="wk">o menu muda todas as semanas</span></div>
@@ -170,10 +225,10 @@ footer{border-top-color:var(--hairline)}
     <p class="lede reveal">Fermento, massa, descanso e forno.</p>
     <div class="tl" id="tl">
       <div class="bar"><i id="tlbar"></i></div>
-      <div class="stage"><span class="pin"></span><span class="k">i.</span><h3>Fermento</h3><p>O ponto de partida de cada pão.</p><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1595801106239-faefa2cdcf75?auto=format&fit=crop&w=600&q=70" alt="Mãos com farinha"></div></div>
-      <div class="stage"><span class="pin"></span><span class="k">ii.</span><h3>Amassar</h3><p>Farinha, água e sal.</p><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=600&q=70" alt="Massa a ser amassada sobre uma bancada"></div></div>
-      <div class="stage"><span class="pin"></span><span class="k">iii.</span><h3>Descansar</h3><p>A massa repousa e ganha forma.</p><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1537734796389-e1fc293cf856?auto=format&fit=crop&w=600&q=70" alt="Bola de massa nas mãos"></div></div>
-      <div class="stage"><span class="pin"></span><span class="k">iv.</span><h3>Forno</h3><p>Cozido na padaria, na Lapa.</p><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1613396874083-2d5fbe59ae79?auto=format&fit=crop&w=600&q=70" alt="Pão acabado de sair do forno sobre uma tábua"></div></div>
+      <div class="stage"><span class="pin"></span><span class="k">i.</span><h3>Fermento</h3><p>O ponto de partida de cada pão.</p><div class="ph"><img width="600" height="900" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1595801106239-faefa2cdcf75?auto=format&fit=crop&w=600&q=70" alt="Mãos com farinha"></div></div>
+      <div class="stage"><span class="pin"></span><span class="k">ii.</span><h3>Amassar</h3><p>Farinha, água e sal.</p><div class="ph"><img width="600" height="400" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=600&q=70" alt="Massa a ser amassada sobre uma bancada"></div></div>
+      <div class="stage"><span class="pin"></span><span class="k">iii.</span><h3>Descansar</h3><p>A massa repousa e ganha forma.</p><div class="ph"><img width="600" height="906" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1537734796389-e1fc293cf856?auto=format&fit=crop&w=600&q=70" alt="Bola de massa nas mãos"></div></div>
+      <div class="stage"><span class="pin"></span><span class="k">iv.</span><h3>Forno</h3><p>Cozido na padaria, na Lapa.</p><div class="ph"><img width="600" height="832" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1613396874083-2d5fbe59ae79?auto=format&fit=crop&w=600&q=70" alt="Pão acabado de sair do forno sobre uma tábua"></div></div>
     </div>
   </div>
 </section>
@@ -183,16 +238,16 @@ footer{border-top-color:var(--hairline)}
     <div class="eyebrow reveal">Na padaria</div>
     <h2 class="reveal">Pão da semana, workshops e encomendas</h2>
     <div class="og" data-stagger>
-      <article class="tile"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1677329175333-c08df2a3181d?auto=format&fit=crop&w=800&q=70" alt="Pães variados lado a lado"></div><div class="bd"><h3>Pão da semana</h3><p>Veja aqui o menu desta semana antes de passar pela loja.</p><a class="more" href="#semana">Ver o menu →</a></div></article>
-      <article class="tile"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1513844316321-dd2466411c4c?auto=format&fit=crop&w=800&q=70" alt="Pessoa a amassar pão numa bancada"></div><div class="bd"><h3>Workshops de pão</h3><p>Aprenda a fazer pão com o Eduardo. Datas e inscrições num só lugar.</p><a class="more" href="tel:+351968022637">Próximas datas: ligue-nos →</a></div></article>
-      <article class="tile"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1768203629089-0b06e1f45ed9?auto=format&fit=crop&w=800&q=70" alt="Baguetes acabadas de fazer"></div><div class="bd"><h3>Encomendas</h3><p>Reserve o seu pão com antecedência e levante-o na loja.</p><a class="more" href="tel:+351968022637">Encomendar →</a></div></article>
+      <article class="tile"><div class="ph"><img width="800" height="1067" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1677329175333-c08df2a3181d?auto=format&fit=crop&w=800&q=70" alt="Pães variados lado a lado"></div><div class="bd"><h3>Pão da semana</h3><p>Veja aqui o menu desta semana antes de passar pela loja.</p><a class="more" href="#semana">Ver o menu →</a></div></article>
+      <article class="tile"><div class="ph"><img width="800" height="533" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1513844316321-dd2466411c4c?auto=format&fit=crop&w=800&q=70" alt="Pessoa a amassar pão numa bancada"></div><div class="bd"><h3>Workshops de pão</h3><p>Aprenda a fazer pão com o Eduardo. Datas e inscrições num só lugar.</p><a class="more" href="tel:+351968022637">Próximas datas: ligue-nos →</a></div></article>
+      <article class="tile"><div class="ph"><img width="800" height="534" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1768203629089-0b06e1f45ed9?auto=format&fit=crop&w=800&q=70" alt="Baguetes acabadas de fazer"></div><div class="bd"><h3>Encomendas</h3><p>Reserve o seu pão com antecedência e levante-o na loja.</p><a class="more" href="tel:+351968022637">Encomendar →</a></div></article>
     </div>
   </div>
 </section>
 
 <section class="baker">
   <div class="wrap bgrid">
-    <div class="ph reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1597604391235-a7429b4b350c?auto=format&fit=crop&w=900&q=75" alt="Pão de massa-mãe sobre uma tábua de madeira" data-parallax="5"></div>
+    <div class="ph reveal"><img width="900" height="675" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1597604391235-a7429b4b350c?auto=format&fit=crop&w=900&q=75" alt="Pão de massa-mãe sobre uma tábua de madeira" data-parallax="5"></div>
     <div>
       <div class="eyebrow reveal">O padeiro</div>
       <h2 class="reveal">Eduardo Pastor</h2>
@@ -230,7 +285,7 @@ footer{border-top-color:var(--hairline)}
 <script type="application/json" id="hours">{"0":null,"1":null,"2":null,"3":["08:00","18:00"],"4":["08:00","18:00"],"5":["08:00","18:00"],"6":["08:00","13:00"]}</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="motion.js?v=5"></script>
+<script src="motion.js?v=6"></script>
 <script>
   // Process timeline fills with scroll; each stage lights up as the bar reaches it
   (() => {

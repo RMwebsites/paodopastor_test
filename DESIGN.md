@@ -33,3 +33,9 @@ Warm paper canvas, high-contrast serif display, earth accent used for details on
 - **Slogan policy:** only the client's own words from Instagram. Real bio slogan verbatim: "Um lugar para ficar mais um pouco".
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — Instagram colours, current
+- **Palette (from @paodopastor):** charcoal #121110 · logo terracotta #C9745D (logo #C26C55) / light #DB957C · olive #313B22 (process section) · sage #A3B28F muted text. Replaces crust orange.
+- Typography, layout and slogan policy unchanged from v3.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
